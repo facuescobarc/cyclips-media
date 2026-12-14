@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-02T16:41:30+01:00",
- "volcado": "2026-12-02T16:39:27+01:00",
+ "generado": "2026-12-14T10:24:51-03:00",
+ "volcado": "2026-12-14T10:21:39-03:00",
  "publicadas_pc": [
   "semana_2026-11-09__c1",
   "semana_2026-11-09__c2",
@@ -23,42 +23,42 @@
  ],
  "piezas": [
   {
-   "clave": "semana_2026-11-30__r11",
-   "semana": "semana_2026-11-30",
-   "id": "r11",
+   "clave": "semana_2026-12-14__r12",
+   "semana": "semana_2026-12-14",
+   "id": "r12",
    "tipo": "reel",
-   "nombre": "Reel \"Alarm at 7\" (Video 17 v2, el reel único de la semana) · lleva la etiqueta de IA de Meta: SÍ (3 tomas Kling, imágenes GPT Image y voz Eleven v4 de Higgsfield) · Escuchalo con sonido (voz Skye: confirmá de oído \"Cyclips\" y el tono)",
-   "dia": "2026-12-03",
+   "nombre": "Reel \"Editor vs Cyclips\" EN ESPAÑOL (Video 18, voz Isabella) · lleva la etiqueta de IA de Meta: SÍ · Escuchá la voz con sonido (voz nueva: confirmá de oído \"Sáiclips\") · Nota: en el último segundo y medio de la toma 2 algunos billetes se parecen al dólar (ver LEEME)",
+   "dia": "2026-12-15",
    "hora": "18:00",
    "tz": "Europe/Rome",
-   "orden": 51,
+   "orden": 66,
    "depende_de": null,
    "pareja_de": null,
-   "texto": "Stream ended at 3. Alarm at 7. Work at 9, and nobody's rewatching four hours before that.\nCyclips watches the whole stream while you sleep, so your clips are ready by the time the coffee is.\nSend this to the streamer who works at 9.\n60 free minutes, no card needed · cyclips.com\n\n#streamer #twitchstreamer #streamerlife #gamingclips #contentcreator",
+   "texto": "Un editor de clips puede costar más de 400 dólares al mes.\nCyclips mira tu directo entero y te corta los mejores momentos desde US$15, sin suscripción.\nMándaselo al streamer que todavía edita a mano.\n60 minutos gratis · cyclips.com\n\n#streamer #twitchstreamer #creadordecontenido #clipsdegaming #streamerlife",
    "primer_comentario": null,
    "ia": true,
    "tiktok": {
     "sube": true,
-    "titulo": "Stream ended at 3. Alarm at 7. Work at 9, and nobody's rewatching four hours before that."
+    "titulo": "Un editor de clips puede costar más de 400 dólares al mes."
    },
    "urls": [
-    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-11-30/r11_video.mp4"
+    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-14/r12_video.mp4"
    ],
    "md5": [
-    "fc58d014f6146a37417860afce073168"
+    "5dec4d1d2e6025092fec4b6ec7d222fd"
    ]
   },
   {
-   "clave": "semana_2026-11-30__s28",
-   "semana": "semana_2026-11-30",
-   "id": "s28",
+   "clave": "semana_2026-12-14__s35",
+   "semana": "semana_2026-12-14",
+   "id": "s35",
    "tipo": "historia",
-   "nombre": "Historia 28 (aviso del reel \"Alarm at 7\")",
-   "dia": "2026-12-03",
+   "nombre": "Historia 35 (aviso del reel \"Editor vs Cyclips\" en español)",
+   "dia": "2026-12-15",
    "hora": "18:00",
    "tz": "Europe/Rome",
-   "orden": 52,
-   "depende_de": "r11",
+   "orden": 67,
+   "depende_de": "r12",
    "pareja_de": null,
    "texto": "",
    "primer_comentario": null,
@@ -68,49 +68,49 @@
     "titulo": null
    },
    "urls": [
-    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-11-30/s28_video.mp4"
+    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-14/s35_video.mp4"
    ],
    "md5": [
-    "bddc66baa252bf403e25aa05b3851e9d"
+    "fb4f6b0572b58aad14133376e83427cd"
    ]
   },
   {
-   "clave": "semana_2026-11-30__s26",
-   "semana": "semana_2026-11-30",
-   "id": "s26",
-   "tipo": "historia",
-   "nombre": "Historia 26 \"Reacting live for hours?\" (directa, awards night 10/12)",
-   "dia": "2026-12-02",
+   "clave": "semana_2026-12-14__r13",
+   "semana": "semana_2026-12-14",
+   "id": "r13",
+   "tipo": "reel",
+   "nombre": "Reel \"Editor vs Cyclips\" IN ENGLISH (Video 18, voz Skye) · lleva la etiqueta de IA de Meta: SÍ · Nota: en el último segundo y medio de la toma 2 algunos billetes se parecen al dólar (ver LEEME)",
+   "dia": "2026-12-17",
    "hora": "18:00",
    "tz": "Europe/Rome",
-   "orden": 55,
+   "orden": 68,
    "depende_de": null,
    "pareja_de": null,
-   "texto": "",
+   "texto": "A clip editor can cost over $400 a month.\nCyclips watches your whole stream and cuts your best moments from $15, no subscription.\nSend this to the streamer who still cuts by hand.\n60 free minutes · cyclips.com\n\n#streamer #twitchstreamer #gamingclips #contentcreator #streamertips",
    "primer_comentario": null,
    "ia": true,
    "tiktok": {
-    "sube": false,
-    "titulo": null
+    "sube": true,
+    "titulo": "A clip editor can cost over $400 a month."
    },
    "urls": [
-    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-11-30/s26_video.mp4"
+    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-14/r13_video.mp4"
    ],
    "md5": [
-    "5f01c80ae7e40e65eee287b333614d4a"
+    "b3564a8cf71f0c3dc7ba86996c8673a3"
    ]
   },
   {
-   "clave": "semana_2026-11-30__s22",
-   "semana": "semana_2026-11-30",
-   "id": "s22",
+   "clave": "semana_2026-12-14__s36",
+   "semana": "semana_2026-12-14",
+   "id": "s36",
    "tipo": "historia",
-   "nombre": "Historia 22 \"Pin your best clip\" (consejo)",
-   "dia": "2026-12-04",
+   "nombre": "Historia 36 (aviso del reel \"Editor vs Cyclips\" en inglés)",
+   "dia": "2026-12-17",
    "hora": "18:00",
    "tz": "Europe/Rome",
-   "orden": 56,
-   "depende_de": null,
+   "orden": 69,
+   "depende_de": "r13",
    "pareja_de": null,
    "texto": "",
    "primer_comentario": null,
@@ -120,244 +120,10 @@
     "titulo": null
    },
    "urls": [
-    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-11-30/s22_video.mp4"
+    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-14/s36_video.mp4"
    ],
    "md5": [
-    "433c406553209df4ff84c8683d153328"
-   ]
-  },
-  {
-   "clave": "semana_2026-11-30__s25",
-   "semana": "semana_2026-11-30",
-   "id": "s25",
-   "tipo": "historia",
-   "nombre": "Historia 25 \"Post the moment\" (consejo)",
-   "dia": "2026-12-05",
-   "hora": "18:00",
-   "tz": "Europe/Rome",
-   "orden": 57,
-   "depende_de": null,
-   "pareja_de": null,
-   "texto": "",
-   "primer_comentario": null,
-   "ia": true,
-   "tiktok": {
-    "sube": false,
-    "titulo": null
-   },
-   "urls": [
-    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-11-30/s25_video.mp4"
-   ],
-   "md5": [
-    "4cc92e17fea8b689424c1f3dc58747b2"
-   ]
-  },
-  {
-   "clave": "semana_2026-11-30__s23",
-   "semana": "semana_2026-11-30",
-   "id": "s23",
-   "tipo": "historia",
-   "nombre": "Historia 23 \"Sunday plan\" (directa)",
-   "dia": "2026-12-06",
-   "hora": "18:00",
-   "tz": "Europe/Rome",
-   "orden": 58,
-   "depende_de": null,
-   "pareja_de": null,
-   "texto": "",
-   "primer_comentario": null,
-   "ia": true,
-   "tiktok": {
-    "sube": false,
-    "titulo": null
-   },
-   "urls": [
-    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-11-30/s23_video.mp4"
-   ],
-   "md5": [
-    "4b000812c00a53571ece478296304b42"
-   ]
-  },
-  {
-   "clave": "semana_2026-12-07__s29",
-   "semana": "semana_2026-12-07",
-   "id": "s29",
-   "tipo": "historia",
-   "nombre": "Historia 29 \"Weekend streams. Monday moments.\" (directa)",
-   "dia": "2026-12-07",
-   "hora": "18:00",
-   "tz": "Europe/Rome",
-   "orden": 59,
-   "depende_de": null,
-   "pareja_de": null,
-   "texto": "",
-   "primer_comentario": null,
-   "ia": true,
-   "tiktok": {
-    "sube": false,
-    "titulo": null
-   },
-   "urls": [
-    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-07/s29_video.mp4"
-   ],
-   "md5": [
-    "b8841bef4cc8ef7f2366694d70101a3f"
-   ]
-  },
-  {
-   "clave": "semana_2026-12-07__s30",
-   "semana": "semana_2026-12-07",
-   "id": "s30",
-   "tipo": "historia",
-   "nombre": "Historia 30 \"Post while chat remembers\" (consejo)",
-   "dia": "2026-12-08",
-   "hora": "18:00",
-   "tz": "Europe/Rome",
-   "orden": 60,
-   "depende_de": null,
-   "pareja_de": null,
-   "texto": "",
-   "primer_comentario": null,
-   "ia": true,
-   "tiktok": {
-    "sube": false,
-    "titulo": null
-   },
-   "urls": [
-    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-07/s30_video.mp4"
-   ],
-   "md5": [
-    "5cfcf635498280e16be4930973ac0720"
-   ]
-  },
-  {
-   "clave": "semana_2026-12-07__s31",
-   "semana": "semana_2026-12-07",
-   "id": "s31",
-   "tipo": "historia",
-   "nombre": "Historia 31 \"Wait, go back 10 seconds\" (humor, va primero)",
-   "dia": "2026-12-09",
-   "hora": "18:00",
-   "tz": "Europe/Rome",
-   "orden": 61,
-   "depende_de": null,
-   "pareja_de": null,
-   "texto": "",
-   "primer_comentario": null,
-   "ia": true,
-   "tiktok": {
-    "sube": false,
-    "titulo": null
-   },
-   "urls": [
-    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-07/s31_video.mp4"
-   ],
-   "md5": [
-    "f3a3adee12d7d61c838376968eecc970"
-   ]
-  },
-  {
-   "clave": "semana_2026-12-07__s31b",
-   "semana": "semana_2026-12-07",
-   "id": "s31b",
-   "tipo": "historia",
-   "nombre": "Historia 31b \"Cyclips already went back\" (pareja de s31, va segunda)",
-   "dia": "2026-12-09",
-   "hora": "18:00",
-   "tz": "Europe/Rome",
-   "orden": 62,
-   "depende_de": null,
-   "pareja_de": null,
-   "texto": "",
-   "primer_comentario": null,
-   "ia": true,
-   "tiktok": {
-    "sube": false,
-    "titulo": null
-   },
-   "urls": [
-    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-07/s31b_video.mp4"
-   ],
-   "md5": [
-    "86d29027984eb0c23c947ae2df661b9b"
-   ]
-  },
-  {
-   "clave": "semana_2026-12-07__s32",
-   "semana": "semana_2026-12-07",
-   "id": "s32",
-   "tipo": "historia",
-   "nombre": "Historia 32 \"Reacted all night?\" (directa, día después de los premios)",
-   "dia": "2026-12-11",
-   "hora": "18:00",
-   "tz": "Europe/Rome",
-   "orden": 63,
-   "depende_de": null,
-   "pareja_de": null,
-   "texto": "",
-   "primer_comentario": null,
-   "ia": true,
-   "tiktok": {
-    "sube": false,
-    "titulo": null
-   },
-   "urls": [
-    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-07/s32_video.mp4"
-   ],
-   "md5": [
-    "07e10d2d34a553e02522899de5e46632"
-   ]
-  },
-  {
-   "clave": "semana_2026-12-07__s33",
-   "semana": "semana_2026-12-07",
-   "id": "s33",
-   "tipo": "historia",
-   "nombre": "Historia 33 \"Keep the action in the middle\" (consejo)",
-   "dia": "2026-12-12",
-   "hora": "18:00",
-   "tz": "Europe/Rome",
-   "orden": 64,
-   "depende_de": null,
-   "pareja_de": null,
-   "texto": "",
-   "primer_comentario": null,
-   "ia": true,
-   "tiktok": {
-    "sube": false,
-    "titulo": null
-   },
-   "urls": [
-    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-07/s33_video.mp4"
-   ],
-   "md5": [
-    "4e057089d14b2a7b0dc4296289d5c4d4"
-   ]
-  },
-  {
-   "clave": "semana_2026-12-07__s34",
-   "semana": "semana_2026-12-07",
-   "id": "s34",
-   "tipo": "historia",
-   "nombre": "Historia 34 \"Holiday streams coming?\" (directa)",
-   "dia": "2026-12-13",
-   "hora": "18:00",
-   "tz": "Europe/Rome",
-   "orden": 65,
-   "depende_de": null,
-   "pareja_de": null,
-   "texto": "",
-   "primer_comentario": null,
-   "ia": true,
-   "tiktok": {
-    "sube": false,
-    "titulo": null
-   },
-   "urls": [
-    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-07/s34_video.mp4"
-   ],
-   "md5": [
-    "dcdd995eab8541c8049a385c98baa370"
+    "494ef03c3c21a6b3430513c39dce1195"
    ]
   }
  ]
