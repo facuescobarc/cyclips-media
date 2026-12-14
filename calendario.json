@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-14T10:24:51-03:00",
- "volcado": "2026-12-14T10:21:39-03:00",
+ "generado": "2026-12-14T10:35:24-03:00",
+ "volcado": "2026-12-14T10:33:49-03:00",
  "publicadas_pc": [
   "semana_2026-11-09__c1",
   "semana_2026-11-09__c2",
@@ -124,6 +124,110 @@
    ],
    "md5": [
     "494ef03c3c21a6b3430513c39dce1195"
+   ]
+  },
+  {
+   "clave": "semana_2026-12-14__s38",
+   "semana": "semana_2026-12-14",
+   "id": "s38",
+   "tipo": "historia",
+   "nombre": "Historia 38 \"Watch it with the sound off\" (consejo)",
+   "dia": "2026-12-16",
+   "hora": "18:00",
+   "tz": "Europe/Rome",
+   "orden": 71,
+   "depende_de": null,
+   "pareja_de": null,
+   "texto": "",
+   "primer_comentario": null,
+   "ia": true,
+   "tiktok": {
+    "sube": false,
+    "titulo": null
+   },
+   "urls": [
+    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-14/s38_video.mp4"
+   ],
+   "md5": [
+    "3ff2b9476925d3f03240a270081e150f"
+   ]
+  },
+  {
+   "clave": "semana_2026-12-14__s39",
+   "semana": "semana_2026-12-14",
+   "id": "s39",
+   "tipo": "historia",
+   "nombre": "Historia 39 \"Friday night stream. Saturday moments.\" (directa)",
+   "dia": "2026-12-18",
+   "hora": "18:00",
+   "tz": "Europe/Rome",
+   "orden": 72,
+   "depende_de": null,
+   "pareja_de": null,
+   "texto": "",
+   "primer_comentario": null,
+   "ia": true,
+   "tiktok": {
+    "sube": false,
+    "titulo": null
+   },
+   "urls": [
+    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-14/s39_video.mp4"
+   ],
+   "md5": [
+    "2b25b445aa2fba17a785ce628e140e6a"
+   ]
+  },
+  {
+   "clave": "semana_2026-12-14__s40",
+   "semana": "semana_2026-12-14",
+   "id": "s40",
+   "tipo": "historia",
+   "nombre": "Historia 40 \"When are your viewers online?\" (consejo)",
+   "dia": "2026-12-19",
+   "hora": "18:00",
+   "tz": "Europe/Rome",
+   "orden": 73,
+   "depende_de": null,
+   "pareja_de": null,
+   "texto": "",
+   "primer_comentario": null,
+   "ia": true,
+   "tiktok": {
+    "sube": false,
+    "titulo": null
+   },
+   "urls": [
+    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-14/s40_video.mp4"
+   ],
+   "md5": [
+    "f03dce9682b84c2b3daa77e0214051d1"
+   ]
+  },
+  {
+   "clave": "semana_2026-12-14__s41",
+   "semana": "semana_2026-12-14",
+   "id": "s41",
+   "tipo": "historia",
+   "nombre": "Historia 41 \"Reply with the clip\" (consejo)",
+   "dia": "2026-12-20",
+   "hora": "18:00",
+   "tz": "Europe/Rome",
+   "orden": 74,
+   "depende_de": null,
+   "pareja_de": null,
+   "texto": "",
+   "primer_comentario": null,
+   "ia": true,
+   "tiktok": {
+    "sube": false,
+    "titulo": null
+   },
+   "urls": [
+    "https://raw.githubusercontent.com/facuescobarc/cyclips-media/main/semana_2026-12-14/s41_video.mp4"
+   ],
+   "md5": [
+    "8ae01925ec8599d22cdb3cb9a6fac7d4"
    ]
   }
  ]
